@@ -1,0 +1,25 @@
+<h1> Cancer Prediction Model</h1>
+<br>
+<form method="post">
+<input type="text"  name="Age"  placeholder="Age"  > <br>
+<input type="text"  name="Fatigue"  placeholder="Fatigue from 0-3"  > <br>
+<input type="text"  name="Coughing"  placeholder="Coughing from 0-3"  > <br>
+<input type="text"  name="Shortness_Breath"  placeholder="Shortness_Breath from 0-3"  > <br>
+<input type="text"  name="Weight_Loss"  placeholder="Weight_Loss from 0-3"  > <br>
+<input type="text"  name="Smoking_History"  placeholder="Smoking_History from 0-1"  > <br>
+
+<br>
+
+    <button type="submit">Submit here</button>
+</form>
+
+
+<br><br><br>
+
+{% if result == 1%}
+<h3 style="background-color: red;"> You might have cancer, consult doctor</h3>
+{% elif result == 0 %}
+<h3 style="background-color: green;">You are fit and fine</h3>
+{%else %}
+<h3>Your Data will be displayed here</h3>
+{% endif %}
